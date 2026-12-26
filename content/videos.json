@@ -1,6 +1,43 @@
 {
   "videos": [
     {
+      "id": "EMKdUXhfG-0",
+      "title": "That Tiny Sliding Door on Your Christmas Light Plug",
+      "published": "2026-12-26T18:27:40+00:00",
+      "description": "That little sliding door on the plug hides a small glass fuse. Daisy-chain too many strands and it melts cleanly to cut the power before the cord overheats. #Electronics #Engineering",
+      "short": true,
+      "topics": [],
+      "slug": "that-tiny-sliding-door-on-your-christmas-light-plug"
+    },
+    {
+      "id": "QZ1L82Wv0NE",
+      "title": "Why Some LED Christmas Lights Flicker",
+      "published": "2026-12-26T18:27:05+00:00",
+      "description": "Wall power flips direction 60 times a second. Simple LED strands only light on half of that wave and blink fast. A tiny rectifier chip turns it into steady current. #LED #Electronics",
+      "short": true,
+      "topics": [],
+      "slug": "why-some-led-christmas-lights-flicker",
+      "length": "0:35"
+    },
+    {
+      "id": "ktEMJxY3ILY",
+      "title": "How One Dead Christmas Light Doesn't Kill the Whole Strand",
+      "published": "2026-12-26T18:26:27+00:00",
+      "description": "Inside each mini bulb, a tiny shunt wire sits under the filament. When the filament burns out, the shunt bridges the gap so the rest of the strand stays lit. #ChristmasLights #Electronics",
+      "short": true,
+      "topics": [],
+      "slug": "how-one-dead-christmas-light-doesnt-kill-the-whole-strand-2"
+    },
+    {
+      "id": "paSn8FIJ3IQ",
+      "title": "How One Dead Christmas Light Doesn't Kill the Whole Strand",
+      "published": "2026-12-26T18:24:34+00:00",
+      "description": "Ever plug in a strand of Christmas lights, find one dead bulb, and watch half the tree go dark? Then another strand loses a bulb and the rest keep glowing like nothing happened.\n\nThis video breaks down the tech hiding inside holiday lights, explained plainly: why old series-wired strands go dark when one filament snaps, the tiny shunt wire that bridges a burned-out mini bulb so the rest of the strand stays lit, the catch that makes the remaining bulbs run hotter, how parallel-wired strands give each bulb its own lane, why some LED strands flicker on alternating current and how a small rectifier chip smooths it out, and the little glass fuse behind the sliding door on the plug that cuts power when too many strands are daisy-chained.\n\nNext up: the tech behind the New Year's Eve ball drop, from tens of thousands of LED bulbs to the timing that hits midnight on the exact second.\n\nMore at https://wannaknowtech.com\n\nThe narration in this video uses an AI-generated voice.\n\n0:00 Christmas Lights: How They Actually Work\n0:18 One Single Loop: Series Wiring\n0:41 The Tiny Shunt Detour\n1:12 Same Wall Push, Fewer Bulbs\n1:32 Independent Lanes: Parallel Wiring\n1:52 Why Some LEDs Flicker\n2:27 That Tiny Sliding Door on the Plug\n2:58 Which Kind Is on Your Tree?\n3:32 The Whole Holiday Light Puzzle\n3:50 Up Next: New Year's Eve Ball Drop Tech\n4:06 End Screen\n\n#ChristmasLights #Electronics",
+      "short": false,
+      "topics": [],
+      "slug": "how-one-dead-christmas-light-doesnt-kill-the-whole-strand"
+    },
+    {
       "id": "XRuubthH4Lg",
       "title": "Every US Launch Coast Unlocks a Different Orbit",
       "published": "2026-12-21T22:01:25+00:00",

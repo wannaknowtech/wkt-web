@@ -1,89 +1,40 @@
 {
   "videos": [
     {
-      "id": "XRuubthH4Lg",
-      "title": "Every US Launch Coast Unlocks a Different Orbit",
-      "published": "2026-12-21T22:01:25+00:00",
+      "id": "EMKdUXhfG-0",
+      "title": "That Tiny Sliding Door on Your Christmas Light Plug",
+      "published": "2026-12-26T18:27:40+00:00",
       "short": true,
       "topics": [],
-      "page": "/videos/every-us-launch-coast-unlocks-a-different-orbit/",
-      "youtube": "https://www.youtube.com/shorts/XRuubthH4Lg"
+      "page": "/videos/that-tiny-sliding-door-on-your-christmas-light-plug/",
+      "youtube": "https://www.youtube.com/shorts/EMKdUXhfG-0"
     },
     {
-      "id": "WOewLF3Dg_s",
-      "title": "Why Florida Launches East and California Launches South",
-      "published": "2026-12-21T22:01:02+00:00",
+      "id": "QZ1L82Wv0NE",
+      "title": "Why Some LED Christmas Lights Flicker",
+      "published": "2026-12-26T18:27:05+00:00",
       "short": true,
-      "topics": [
-        "ai-robotics-space"
-      ],
-      "page": "/videos/why-florida-launches-east-and-california-launches-south/",
-      "youtube": "https://www.youtube.com/shorts/WOewLF3Dg_s"
+      "topics": [],
+      "page": "/videos/why-some-led-christmas-lights-flicker/",
+      "youtube": "https://www.youtube.com/shorts/QZ1L82Wv0NE"
     },
     {
-      "id": "O3LycBiDlBE",
-      "title": "Why Rockets Get a Free Speed Boost From Earth's Spin",
-      "published": "2026-12-21T22:00:16+00:00",
+      "id": "ktEMJxY3ILY",
+      "title": "How One Dead Christmas Light Doesn't Kill the Whole Strand",
+      "published": "2026-12-26T18:26:27+00:00",
       "short": true,
-      "topics": [
-        "ai-robotics-space"
-      ],
-      "page": "/videos/why-rockets-get-a-free-speed-boost-from-earths-spin/",
-      "youtube": "https://www.youtube.com/shorts/O3LycBiDlBE"
+      "topics": [],
+      "page": "/videos/how-one-dead-christmas-light-doesnt-kill-the-whole-strand-2/",
+      "youtube": "https://www.youtube.com/shorts/ktEMJxY3ILY"
     },
     {
-      "id": "kQG6HKJra-o",
-      "title": "Why US Rockets Launch From Different Coasts",
-      "published": "2026-12-21T21:58:57+00:00",
+      "id": "paSn8FIJ3IQ",
+      "title": "How One Dead Christmas Light Doesn't Kill the Whole Strand",
+      "published": "2026-12-26T18:24:34+00:00",
       "short": false,
-      "topics": [
-        "ai-robotics-space"
-      ],
-      "page": "/videos/why-us-rockets-launch-from-different-coasts/",
-      "youtube": "https://www.youtube.com/watch?v=kQG6HKJra-o"
-    },
-    {
-      "id": "XoFZ7E-dOzI",
-      "title": "How Dead Reckoning Works (And Why Sensors Drift)",
-      "published": "2026-12-21T20:39:33+00:00",
-      "short": true,
       "topics": [],
-      "page": "/videos/how-dead-reckoning-works-and-why-sensors-drift/",
-      "youtube": "https://www.youtube.com/shorts/XoFZ7E-dOzI"
-    },
-    {
-      "id": "TLzzEDFnovs",
-      "title": "Before & After: Fix a Weak AI Prompt",
-      "published": "2026-12-21T20:37:08+00:00",
-      "short": true,
-      "topics": [
-        "backups",
-        "ai-robotics-space"
-      ],
-      "page": "/videos/before-after-fix-a-weak-ai-prompt/",
-      "youtube": "https://www.youtube.com/shorts/TLzzEDFnovs"
-    },
-    {
-      "id": "dgRjf74OAIU",
-      "title": "The 4-Part Blueprint for Better AI Prompts",
-      "published": "2026-12-21T20:36:38+00:00",
-      "short": true,
-      "topics": [
-        "ai-robotics-space"
-      ],
-      "page": "/videos/the-4-part-blueprint-for-better-ai-prompts/",
-      "youtube": "https://www.youtube.com/shorts/dgRjf74OAIU"
-    },
-    {
-      "id": "MmazbkBPWyA",
-      "title": "Vague Prompt? AI Just Guesses",
-      "published": "2026-12-21T20:36:00+00:00",
-      "short": true,
-      "topics": [
-        "ai-robotics-space"
-      ],
-      "page": "/videos/vague-prompt-ai-just-guesses/",
-      "youtube": "https://www.youtube.com/shorts/MmazbkBPWyA"
+      "page": "/videos/how-one-dead-christmas-light-doesnt-kill-the-whole-strand/",
+      "youtube": "https://www.youtube.com/watch?v=paSn8FIJ3IQ"
     }
   ]
 }
